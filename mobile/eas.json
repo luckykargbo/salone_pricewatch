@@ -7,12 +7,18 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
+      "ios": {
+        "simulator": false
+      },
       "env": {
         "EXPO_PUBLIC_APP_ENV": "development"
       }
     },
     "preview": {
       "distribution": "internal",
+      "ios": {
+        "distribution": "internal"
+      },
       "android": {
         "buildType": "apk"
       },
@@ -21,7 +27,11 @@
       }
     },
     "production": {
+      "distribution": "store",
       "autoIncrement": true,
+      "ios": {
+        "distribution": "store"
+      },
       "env": {
         "EXPO_PUBLIC_APP_ENV": "production"
       }

@@ -12,7 +12,10 @@
       "bundleIdentifier": "sl.pricewatch.mobile",
       "buildNumber": "1",
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
       }
     },
     "android": {
@@ -38,14 +41,24 @@
           "imageWidth": 180
         }
       ],
-      "expo-secure-store"
+      "expo-secure-store",
+      "expo-notifications"
     ],
     "experiments": {
       "typedRoutes": true
     },
     "extra": {
       "appEnv": "development",
-      "phase": "Phase 12 — Production Release Readiness"
-    }
+      "phase": "Phase 12 — Production Release Readiness",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6e61b95f-82f5-4488-9c80-1a674646e948"
+      }
+    },
+    "owner": "lucky_ai_1"
   }
 }

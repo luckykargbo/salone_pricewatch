@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complaint Status Update — Salone PriceWatch</title>
+  </head>
+  <body style="margin:0;padding:0;background-color:#F5F7FA;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1E293B;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#F5F7FA;padding:24px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:560px;background-color:#FFFFFF;border-radius:14px;overflow:hidden;border:1px solid #E2E8F0;">
+            <tr><td style="height:4px;background:linear-gradient(90deg,#1EB53A 0%,#FFFFFF 50%,#0072C6 100%);"></td></tr>
+            <tr>
+              <td style="background-color:#0F294A;padding:24px 28px;">
+                <div style="font-size:20px;font-weight:700;color:#FFFFFF;">Salone PriceWatch</div>
+                <div style="font-size:12px;color:#CBD5E1;margin-top:4px;">Know the price. Understand the change. Stay informed.</div>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:28px;">
+                <h1 style="margin:0 0 12px 0;font-size:20px;color:#0F294A;">Update on your complaint</h1>
+                <p style="margin:0 0 16px 0;font-size:15px;line-height:23px;color:#334155;">
+                  There is a public status update for complaint <strong>{{ .ReferenceCode }}</strong>:
+                </p>
+                <p style="margin:0 0 16px 0;font-size:15px;font-weight:700;color:#0D7C7B;">
+                  Current Status: {{ .Status }}
+                </p>
+                <p style="margin:0 0 16px 0;font-size:14px;line-height:22px;color:#334155;">
+                  {{ .PublicNote }}
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
